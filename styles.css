@@ -1,0 +1,103 @@
+.askit-chatbot-container {
+    position: fixed;
+    width: 480px;
+    height: 70%;
+    border: 1px solid #dcdcdc;
+    bottom: 65px;
+    right: 30px;
+    background: #f2f2f2;
+    border-top-left-radius: 3px;
+    z-index: 10000;
+    display: none;
+    box-shadow: 0 8px 16px 0 rgba(0, 0, 0, 0.2);
+    animation: floatup .5s forwards;
+}
+
+#askit-chatbot-icon {
+    text-align: center;
+    position: fixed;
+    bottom: 0;
+    right: 10px;
+    width: 100px;
+    margin-bottom: 10px;
+    cursor: pointer;
+    z-index: 1000;
+    animation: floatup .5s forwards;
+    cursor: pointer;
+}
+
+#askit-chatbot-iframe {
+    background: white;
+    position: fixed;
+    bottom: 10px;
+    right: 20px;
+    max-width: 480px;
+    width: 400px;
+    height: calc(80%);
+    border: none;
+    display: none;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+    border-radius: 10px;
+}
+
+#askit-chatbot-iframe>iframe {
+    width: 100%;
+    height: 100%;
+    border: unset;
+}
+
+#askit-chatbot-iframe.max {
+    position: absolute;
+    z-index: 9999;
+    width: 96% !important;
+    height: 97vh !important;
+    max-width: unset !important;
+}
+
+#askec-chatbot-iframe {
+    background: white;
+    position: fixed;
+    bottom: 10px;
+    right: 20px;
+    max-width: 480px;
+    width: 400px;
+    height: calc(80%);
+    border: none;
+    display: none;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+    border-radius: 10px;
+}
+
+#askec-chatbot-iframe>iframe {
+    width: 100%;
+    height: 100%;
+    border: unset;
+}
+
+#askec-chatbot-iframe.max {
+    position: absolute;
+    z-index: 9999;
+    width: 96% !important;
+    height: 97vh !important;
+    max-width: unset !important;
+}
+
+.askit-bot_p_img {
+    width: 80px;
+    border-radius: 50%;
+    background: #fff;
+    box-shadow: 0px 0px 16px 0px rgba(0, 0, 0, 0.26), 0px 0px 16px 0px rgba(0, 0, 0, 0.26);
+}
+
+#avaamo__popup {
+    bottom: 10px !important;
+    right: 10px !important;
+}
+
+.avaamo__icon {
+    display: none !important;
+}
+
+.avm-bot-welcome-notification {
+    display: none !important;
+}
